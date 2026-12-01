@@ -76,13 +76,6 @@ API REST para gerenciamento de agendamentos, com regras de negócio, persistênc
 
 <div align="center">
 
-### GitHub Stats
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=matheusmi2&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusmi2&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-
----
-
 <sub>Always learning, building and improving.</sub>
 
 </div>
